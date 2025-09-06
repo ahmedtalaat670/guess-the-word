@@ -1,152 +1,153 @@
 * {
-    box-sizing: border-box;
+  box-sizing: border-box;
 }
 body {
-    /* background-color: white; */
-    margin: 0;
-    padding: 0;
-    background-color: white;
+  /* background-color: white; */
+  margin: 0;
+  padding: 0;
+  background-color: white;
 }
 
 h1 {
-    margin: 0;
-    padding-bottom: 100px;
-    padding-top: 30px;
-    text-align: center;
-    background-color: lightgray;
+  margin: 0;
+  padding-bottom: 100px;
+  padding-top: 30px;
+  text-align: center;
+  background-color: lightgray;
 }
 
 footer {
-    position: fixed;
-    bottom: 0;
-    background-color: lightgray;
-    width: 100%;
-    text-align: center;
-    font-weight: bold;
-    font-size: 20px;
-    /* height: 4%; */
+  position: fixed;
+  bottom: 0;
+  background-color: lightgray;
+  width: 100%;
+  text-align: center;
+  font-weight: bold;
+  font-size: 20px;
+  /* height: 4%; */
 }
 
 .guess-game {
-    display: flex;
-    justify-content: space-evenly;
-    align-items: flex-start;
-    background-color: lightgray;
-    height: 80vh;
-    .game-area {
-        .message {
-            text-align: center;
-            font-weight: bold;
-            font-size: 30px;
-            margin-top: 20px;
-            span {
-                display: block;
-                color: green;
-                font-size: 40px;
-                margin-top: 5px;
-            }
-        }
-
-        .inputs {
-            input {
-                width: 50px;
-                height: 50px; 
-                padding: 5px 15px;
-                outline: #ccc;
-                margin-bottom: 10px;
-                font-size: 25px;
-                margin-right: 8px;
-                border: none;
-                border-bottom: 2px solid black;
-                /* background-color: red; */
-                background-color: white;
-                
-                &.right {
-                    background-color: green;
-                        }
-                &.nright {
-                    background-color: blue;
-                        }
-                &.no {
-                    background-color: red;
-                    }
-            }   
-            .disabled {
-                opacity: 0.5;
-                pointer-events: none;
-            }
-        
-        span {
-            font-size: 30px;
-            margin-right: 15px;
-        }
-                }
-        .control {
-            display: flex;
-            align-items: center;
-            margin-top: 20px;
-            .button {
-                flex: 1;
-                height: 50px;
-                background-color: red;
-                font-weight: bold;
-                font-size: 20px;
-                border: none;
-                cursor: pointer;
-                border-radius: 8px;
-            }
-            .hint {
-                margin-left: 10px;
-                height: 50px;
-                width: 90px;
-                background-color: aqua;
-                border: none;
-                border-radius: 8px;
-                font-size: 15px;
-                font-weight: bold;
-                cursor: pointer;
-            }
-        }
-    }
-    .key-colors{
-        /* display: flex; */
-        /* text-align: center; */
-        margin-top: 50px;
-        .key-color {
-            display: flex;
-            text-align: center;
-            margin-bottom: 15px;
-            .key {
-                width: 20px;
-                height: 20px;
-                border-radius: 50%;
-                /* border: 1px solid red; */
-                margin-right: 10px;
-                
-                &.right {
-                    color: white;
-                    background-color: green;
-                }
-                &.nright {
-                    background-color: blue;
-                    color: white;
-                }
-                &.no {
-                    background-color: red;
-                    color: white;
-                }
-            }
-
-        }
+  display: flex;
+  justify-content: space-evenly;
+  align-items: flex-start;
+  background-color: lightgray;
+  height: 80vh;
+  .game-area {
+    .message {
+      text-align: center;
+      font-weight: bold;
+      font-size: 30px;
+      margin-top: 20px;
+      span {
+        display: block;
+        color: green;
+        font-size: 40px;
+        margin-top: 5px;
+      }
     }
 
+    .inputs {
+      input {
+        width: 50px;
+        height: 50px;
+        padding: 5px 15px;
+        outline: #ccc;
+        margin-bottom: 10px;
+        font-size: 25px;
+        margin-right: 8px;
+        border: none;
+        border-bottom: 2px solid black;
+        /* background-color: red; */
+        background-color: white;
+
+        &.right {
+          background-color: green;
+        }
+        &.nright {
+          background-color: blue;
+        }
+        &.no {
+          background-color: red;
+        }
+      }
+      .disabled {
+        opacity: 0.5;
+        pointer-events: none;
+      }
+
+      span {
+        font-size: 30px;
+        margin-right: 15px;
+      }
+    }
+    .control {
+      display: flex;
+      align-items: center;
+      margin-top: 20px;
+      .button {
+        flex: 1;
+        height: 50px;
+        background-color: red;
+        font-weight: bold;
+        font-size: 20px;
+        border: none;
+        cursor: pointer;
+        border-radius: 8px;
+      }
+      .hint {
+        margin-left: 10px;
+        height: 50px;
+        width: 90px;
+        background-color: aqua;
+        border: none;
+        border-radius: 8px;
+        font-size: 15px;
+        font-weight: bold;
+        cursor: pointer;
+      }
+    }
+  }
+  .key-colors {
+    /* display: flex; */
+    /* text-align: center; */
+    margin-top: 50px;
+    .key-color {
+      display: flex;
+      text-align: center;
+      margin-bottom: 15px;
+      .key {
+        width: 20px;
+        height: 20px;
+        border-radius: 50%;
+        /* border: 1px solid red; */
+        margin-right: 10px;
+
+        &.right {
+          color: white;
+          background-color: green;
+        }
+        &.nright {
+          background-color: blue;
+          color: white;
+        }
+        &.no {
+          background-color: red;
+          color: white;
+        }
+      }
+    }
+  }
 }
 .right {
-    background-color: green;
+  background-color: green;
 }
 .nright {
-    background-color: blue;
+  background-color: blue;
 }
 .no {
-    background-color: red;
+  background-color: red;
+}
+footer {
+  padding-bottom: 20px;
 }
